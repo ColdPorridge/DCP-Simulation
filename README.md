@@ -1,3 +1,5 @@
+
+
 # DCP simulation
 This repository contains the simulator for DCP:
 
@@ -66,6 +68,7 @@ src_id  dst_id  src_port  dst_port  flow_size  start_time  fct  standalone_fct  
 ```
 
 ## Run MP-RDMA
+These commands assume you have checked out the `mprdma` branch:
 ```
 ./waf --run 'scratch/ring-allreduce exp/allreduce/config_allreduce.txt'
 ./waf --run 'scratch/alltoall exp/alltoall/config_alltoall.txt'
